@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azddine037-byte.github.io/sitemap.xml
+Sitemap: https://azddine037-byte.github.io/azddine-tools/sitemap.xml
